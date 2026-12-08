@@ -1,0 +1,27 @@
+
+/* General page styling */
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Main heading */
+h1 {
+    color: #38bdf8;
+    font-size: 40px;
+}
+
+/* Section headings */
+h2 {
+    color: #38bdf8;
+    margin-top: 30px;
+}
+
+/* Paragraphs */
+p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
